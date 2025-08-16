@@ -19,11 +19,17 @@ colorlog>=6.8.0
 # Testing framework
 pytest>=7.4.0
 
+# LLM wrapper used by Standard Agent
+litellm>=1.41.0
+
+# Jentic SDK (required for JenticClient)
+jentic>=0.1.0
+
 # Platform-specific libraries - UNCOMMENT and install as needed:
 
 # For Slack integration:
-# slack-sdk>=3.26.0
-# slack-bolt>=1.18.0
+slack-sdk>=3.26.0
+slack-bolt>=1.18.0
 
 # For Email integration (SendGrid):
 # sendgrid>=6.10.0

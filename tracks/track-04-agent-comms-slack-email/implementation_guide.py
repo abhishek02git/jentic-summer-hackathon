@@ -6,7 +6,7 @@ This file shows you what your final implementation should be able to do.
 Use this as a reference for what to build, not as a solution to copy.
 """
 
-from integrations.base_agent import create_agent
+from base_agent import create_agent
 
 def example_slack_interaction():
     """

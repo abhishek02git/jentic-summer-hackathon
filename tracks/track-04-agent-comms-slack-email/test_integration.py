@@ -11,7 +11,7 @@ from typing import Dict, Any, List
 from dotenv import load_dotenv
 
 # Import the base agent and your implementations
-from integrations.base_agent import BaseCommunicationAgent, create_agent
+from base_agent import BaseCommunicationAgent, create_agent
 
 load_dotenv()
 
